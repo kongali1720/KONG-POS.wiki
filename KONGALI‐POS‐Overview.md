@@ -1,0 +1,1 @@
+The central entry point for all KONGALI-POS technical documentation
